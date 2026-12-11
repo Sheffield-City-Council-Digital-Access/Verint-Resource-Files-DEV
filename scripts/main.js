@@ -7191,7 +7191,7 @@ function renderAccountDetails(
 ) {
   const welcomeMessage = document.getElementById("welcome-message");
   const accountDetailsPanel = document.getElementById("account-details-panel");
-    console.log('balance', balance)
+
   if (welcomeMessage) {
     welcomeMessage.classList.add("hidden");
   }
