@@ -37,6 +37,7 @@ let maxFileLimit = 3;
 
 let paginationSize = 10;
 let allAccounts = [];
+let totalBalance;
 
 const datePairs = [];
 
@@ -668,14 +669,12 @@ function handleOnReadyEvent(_, kdf) {
 
   // --- SET ADDRESS IF ACCOUNT IUDENTIFIED --------------------------------- \\
   if (
-    (kdf.params["customerid"] &&
-    kdf.params["customerid"] !== "")
-    ||
+    (kdf.params["customerid"] && kdf.params["customerid"] !== "") ||
     (kdf.profileData["customerid"] &&
-    kdf.profileData["customerid"] !== "" &&
-    kdf.profileData["profile-Postcode"] &&
-    kdf.profileData["profile-Postcode"] !== "") &&
-    kdf.name !== "book_repair"
+      kdf.profileData["customerid"] !== "" &&
+      kdf.profileData["profile-Postcode"] &&
+      kdf.profileData["profile-Postcode"] !== "" &&
+      kdf.name !== "book_repair")
   ) {
     const searchInput = document.querySelector(
       `#dform_page_page_about_you input[data-customalias="postcode"]`,
@@ -7175,7 +7174,7 @@ function loadAccountDetails(accountItem, account) {
   // Render the initial account details structure, the tables will be populated once the KDF_custom response comes back.
   // Empty arrays are passed as placeholders since the real data is fetched via the custom action.
   // Pass the current account, even though it won't have the paymentMethod yet.
-  renderAccountDetails(account, [], [], [], [], [], [], []);
+  renderAccountDetails(account, [], [], [], [], [], [], [], totalBalance);
 }
 
 // Function to dynamically render the entire account details section
@@ -7188,10 +7187,11 @@ function renderAccountDetails(
   transactions,
   arrangements,
   notes,
+  balance
 ) {
   const welcomeMessage = document.getElementById("welcome-message");
   const accountDetailsPanel = document.getElementById("account-details-panel");
-
+    console.log('balance', balance)
   if (welcomeMessage) {
     welcomeMessage.classList.add("hidden");
   }
@@ -7204,7 +7204,7 @@ function renderAccountDetails(
       <div><p class="detail-label">Start Date</p><p class="detail-value">${account.formattedCreatedDate}</p></div>
       <div>${account.formattedEndDate ? `<p class="detail-label">End Date</p><p class="detail-value">${account.formattedEndDate}</p>` : ""}</div>
       <div><p class="detail-label">Current Balance</p><p class="detail-value">${summary?.currentBalance || ""}</p></div>
-      <div>${summary.totalBalance ? `<p class="detail-label">Total Balance</p><p class="detail-value">${summary?.totalBalance || ""}</p>` : ""}</div>
+      <div>${balance ? `<p class="detail-label">Total Balance</p><p class="detail-value">${balance || ""}</p>` : ""}</div>
       <div>
         <p class="detail-label">Payment Method</p>
         <p class="detail-value">${payment?.method || ""}${payment?.method !== "Cash Receipting" ? `<br/><span>${payment?.scheduledDate}</span>` : ""}</p>
@@ -7755,60 +7755,54 @@ function populateNotesTable(data) {
   );
 }
 
-
 //#region    Multicheckbox Disables
 
-function disableMultiCheckBox(mchk_field) 
-{
-    // Removes the [] from the field name
-    const fieldName = mchk_field.replace('[]', '');
+function disableMultiCheckBox(mchk_field) {
+  // Removes the [] from the field name
+  const fieldName = mchk_field.replace("[]", "");
 
-    // Builds the multicheck for the field
-    const mchkField = 'input[id^="dform_widget_' + fieldName + '"]';
-    const noneOfAboveChecked = $(mchkField + ':last').is(':checked');
+  // Builds the multicheck for the field
+  const mchkField = 'input[id^="dform_widget_' + fieldName + '"]';
+  const noneOfAboveChecked = $(mchkField + ":last").is(":checked");
 
-    if (noneOfAboveChecked) 
-    {
-        $(mchkField).not(':last').each(function() 
-        {
-            $(this).prop('checked', false);
-            $(this).prop('disabled', true);
-        });
-    } 
-    else 
-    {
-        $(mchkField).not(':last').each(function() 
-        {
-            $(this).prop('disabled', false);
-        });
-    }
+  if (noneOfAboveChecked) {
+    $(mchkField)
+      .not(":last")
+      .each(function () {
+        $(this).prop("checked", false);
+        $(this).prop("disabled", true);
+      });
+  } else {
+    $(mchkField)
+      .not(":last")
+      .each(function () {
+        $(this).prop("disabled", false);
+      });
+  }
 }
 
 //Below version does not require none of the above to be unchecked, this is not the preferred option and is here for instances such as internal forms where it may be requested
 
 //No disables, just toggles checks to unchecked
-function uncheckMultiCheckBox(mchk_field) 
-{
-    // Removes the [] from the field name
-    const fieldName = mchk_field.replace('[]', '');
+function uncheckMultiCheckBox(mchk_field) {
+  // Removes the [] from the field name
+  const fieldName = mchk_field.replace("[]", "");
 
-    // Builds the multicheck for the field
-    const mchkField = 'input[id^="dform_widget_' + fieldName + '"]';
+  // Builds the multicheck for the field
+  const mchkField = 'input[id^="dform_widget_' + fieldName + '"]';
 
-    $(mchkField).on('change', function() 
+  $(mchkField).on("change", function () {
+    if (
+      $(this).is(":checked")
+    ) //for performance unchecking doesn't make a difference so skips below checks
     {
-        if ($(this).is(':checked')) //for performance unchecking doesn't make a difference so skips below checks
-        {
-            if (this === $(mchkField).last()[0]) 
-            {
-                $(mchkField).not(':last').prop('checked', false);
-            } 
-            else 
-            {
-                $(mchkField).last().prop('checked', false);
-            }
-        }
-    });
+      if (this === $(mchkField).last()[0]) {
+        $(mchkField).not(":last").prop("checked", false);
+      } else {
+        $(mchkField).last().prop("checked", false);
+      }
+    }
+  });
 }
 
 //#endregion Multicheckbox Disables
