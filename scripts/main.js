@@ -667,15 +667,14 @@ function handleOnReadyEvent(_, kdf) {
       .textContent.trim();
   }
 
-  // --- SET ADDRESS IF ACCOUNT IUDENTIFIED --------------------------------- \\
+ // --- SET ADDRESS IF ACCOUNT IUDENTIFIED --------------------------------- \\
   if (
     (kdf.params["customerid"] && kdf.params["customerid"] !== "") ||
     (kdf.profileData["customerid"] &&
       kdf.profileData["customerid"] !== "" &&
       kdf.profileData["profile-Postcode"] &&
-      kdf.profileData["profile-Postcode"] !== "" &&
-      kdf.name !== "book_repair")
-  ) {
+      kdf.profileData["profile-Postcode"] !== ""
+  )) {
     const searchInput = document.querySelector(
       `#dform_page_page_about_you input[data-customalias="postcode"]`,
     );
@@ -3584,11 +3583,6 @@ function updateProgressBar(currentPageIndex) {
 // --- SET REPORTER --------------------------------------------------------- \\
 
 function handleSetReporter(date, kdf) {
-  // skip
-  if (kdf.name === "book_repair") {
-    return;
-  }
-
   // Set date to input fields and trigger change
   if (!isNaN(date.getDate())) {
     $("#dform_widget_num_date_of_birth_dd").val(date.getDate()).blur();
