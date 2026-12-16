@@ -70,7 +70,7 @@ const applyHackneyCarriageVehicleLicence = new ContentBusiness(
     
     <p>
       Detailed information about all stages of applying for a hackney carriage Vehicle Licence can be found at:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/hackney" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/hackney" target="_blank" rel="noopener noreferrer">
       Hackney carriage vehicle licence | Sheffield City Council</a>
     </p>
     
@@ -89,7 +89,7 @@ const applyHackneyCarriageVehicleLicence = new ContentBusiness(
     
     <p>
       A link to the online form to be completed can be found here:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/applying-hackney-carriage/apply-new-licence" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/applying-hackney-carriage/apply-new-licence" target="_blank" rel="noopener noreferrer">
       Apply for a new hackney carriage vehicle licence | Sheffield City Council</a>
     </p>
     
@@ -139,7 +139,7 @@ const applyHackneyCarriageVehicleLicence = new ContentBusiness(
         </p>
         <p>
           Customers are advised to check vehicle suitability before applying. Full details can be found here:
-          <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/choosing-hackney-carriage"target="_blank">
+          <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/choosing-hackney-carriage"target="_blank" rel="noopener noreferrer">
           Choosing a hackney carriage | Sheffield City Council</a>
         </p>
         
@@ -228,9 +228,6 @@ const applyHackneyCarriageVehicleLicence = new ContentBusiness(
 
   <h3>Related Information</h3>
   <p>
-    We will try and accommodate requests within 24 hours where possible.
-  </p>
-  <p>
     <strong>Insurance information</strong>
   </p>
   <p>
@@ -295,7 +292,7 @@ const applyKnowledgeTest = new ContentBusiness(
     </p>
     <p>
       Additional information and a link to apply can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/knowledge-test" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/knowledge-test" target="_blank" rel="noopener noreferrer">
       Knowledge Test | Sheffield City Council</a>
     </p>
 
@@ -414,7 +411,7 @@ const applyKnowledgeTest = new ContentBusiness(
       </p>
       <p>
         For information on applying for a new taxi driver licence, visit:
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence" target="_blank">
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence" target="_blank" rel="noopener noreferrer">
            Applying for a new taxi driver licence | Sheffield City Council</a>      
         </a>
         <br>
@@ -488,7 +485,7 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
   
   <p>
     Full details about the process and requirements can be found here: 
-    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator" target="_blank">
+    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator" target="_blank" rel="noopener noreferrer">
     Applying for a new private hire operator licence | Sheffield City Council</a> 
   </p>
   
@@ -513,15 +510,16 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
     <div class="accordion-content">
       <p>Customers need to:</p>
         <ol>
-          <li>Complete the <strong>private hire operator licence application form</strong> online.</li>
-          <li>Once they submit an application, they will receive a questionnaire by email.</li>
+          <li>Download a copy of the <strong>private hire operator licence application form</strong> from the website.</li>
+          <li>Submit the completed application form by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
+          <li>Once they have submitted an application, they will receive a questionnaire by email.</li>
           <li>Complete and submit the questionnaire and any additional supporting documents.</li>
           <li>Ensure all required information is provided, as the council will not process incomplete applications.</li>
         </ol>
     
       <p>
-        The application is completed online via the council’s website - this can be found here: 
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator/apply" target="_blank">
+        The application form can be found on the council’s website, here: 
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator/apply" target="_blank" rel="noopener noreferrer">
         Apply for a new private hire operator licence | Sheffield City Council</a>
       </p>
     
@@ -610,7 +608,7 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
       </p>
       <p> 
         A full breakdown of fees can be found here: 
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator/apply" target="_blank">
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/applying-new-private-hire-operator/apply" target="_blank" rel="noopener noreferrer">
         Apply for a new private hire operator licence | Sheffield City Council</a>
       </p>
     
@@ -658,7 +656,7 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
     
     <p>
       This can be found here: 
-      <a href="https://www.sheffield.gov.uk/sites/default/files/2025-02/private_hire_operator_and_private_hire_vehicle_licence_policy_0_2.pdf" target="_blank">
+      <a href="https://www.sheffield.gov.uk/sites/default/files/2025-02/private_hire_operator_and_private_hire_vehicle_licence_policy_0_2.pdf" target="_blank" rel="noopener noreferrer">
       Private Hire Operator and Vehicle Licence Policy</a>
     </p>
     
@@ -677,7 +675,7 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
     
     `,
 
-  { buttonLabel: "Apply Private Hire Operator Licence", formName: "apply_taxi_operator_lice" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "taxi_operator_new_license_information_provided" },
   {
@@ -723,7 +721,7 @@ const applyPrivateHireVehicleLicence = new ContentBusiness(
     
     <p>
       Detailed information about all stages of applying for a Private Hire Vehicle Licence can be found at:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private" target="_blank" rel="noopener noreferrer">
       Private hire vehicle licence | Sheffield City Council</a>
     </p>
     
@@ -742,7 +740,7 @@ const applyPrivateHireVehicleLicence = new ContentBusiness(
     
     <p>
       A link to the online form to be completed can be found here:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/applying-private-hire/apply-new-licence" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/applying-private-hire/apply-new-licence" target="_blank" rel="noopener noreferrer">
       Apply for a private hire vehicle licence | Sheffield City Council</a>
     </p>
     
@@ -792,7 +790,7 @@ const applyPrivateHireVehicleLicence = new ContentBusiness(
         </p>
         <p>
           Customers are advised to check vehicle suitability before applying. Full details can be found here:
-          <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/choosing-private-hire" target="_blank">
+          <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/choosing-private-hire" target="_blank" rel="noopener noreferrer">
           Choosing a private hire vehicle | Sheffield City Council</a>
         </p>
             <button
@@ -1022,7 +1020,7 @@ const applyTaxiDriverLicence = new ContentBusiness(
   <h3>Useful Links</h3>
     <p>
       Detailed information about all stages of applying for a taxi driver licence can be found at:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence"  rel="noopener noreferrer">
       Applying for a new taxi driver licence | Sheffield City Council</a>
     </p>
     
@@ -1041,7 +1039,7 @@ const applyTaxiDriverLicence = new ContentBusiness(
 
     <p>
       A link to the licensing policy and the online form that needs to be completed can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/apply" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/apply" target="_blank" rel="noopener noreferrer">
       Apply for a new taxi driver licence | Sheffield City Council</a>
     </p>
     
@@ -1120,7 +1118,7 @@ const drivingStandardsTestGuide = new ContentBusiness(
 
     <p>
       Further information and a link to apply can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/driving" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/driving" target="_blank" rel="noopener noreferrer">
       Driving standards test | Sheffield City Council</a> 
     </p>
 
@@ -1309,7 +1307,7 @@ const changeOfNameOrAddress = new ContentBusiness(
     
     <p>
       The update form can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/change-name-or-address" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/change-name-or-address" target="_blank" rel="noopener noreferrer">
       Change of name or address | Sheffield City Council</a>
     </p>
 
@@ -1406,7 +1404,7 @@ const dbsChecksTaxiDrivers = new ContentBusiness(
     </p>
     <p>
       Further details, including how to apply can be found here:
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/taxi-0" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/taxi-0" target="_blank" rel="noopener noreferrer">
       Taxi driver disclosure and barring checks | Sheffield City Council</a>
     </p>
 
@@ -1492,8 +1490,12 @@ const convictionsAndDrivingOffences = new ContentBusiness(
   
   <h3>How to report</h3>
     <p>
-      To report a conviction or offence, you should use the online form available here:.
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/convictions-and-driving-offences" target="_blank">
+      To report a conviction or offence, customers should email the details to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a>.
+    </p>
+    
+    <p>
+      Further details can be found on the Council's website, here:
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/convictions-and-driving-offences" target="_blank" rel="noopener noreferrer">
       Convictions and driving offences | Sheffield City Council</a>
     </p>
 
@@ -1536,7 +1538,7 @@ const convictionsAndDrivingOffences = new ContentBusiness(
 
     `,
 
-  { buttonLabel: "Report Offence", formName: "report_vehicle_offence" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "vehicle_offence_information_provided" },
   {
@@ -1582,7 +1584,7 @@ const taxiDriverMedical = new ContentBusiness(
     </p>
     <p>
       Further information, including a copy of the documentation needed can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/taxi-2"target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/applying-new-taxi-driver-licence/taxi-2"target="_blank" rel="noopener noreferrer">
       Taxi driver medical assessments | Sheffield City Council</a>
     </p>
 
@@ -1716,7 +1718,6 @@ const medicalExemptionsTaxi = new ContentBusiness(
   "Information on medical exemptions for taxi drivers under the Equality Act 2010, including how to apply.",
 
   `
-
     <p>
       Taxi drivers are legally required to assist passengers with disabilities, including carrying <strong>assistance dogs</strong> and helping passengers using 
       <strong>wheelchairs</strong>. This duty is set out under the Equality Act 2010.
@@ -1725,8 +1726,8 @@ const medicalExemptionsTaxi = new ContentBusiness(
       A <strong>medical exemption</strong> may be granted if a driver has a medical condition that <strong>prevents them from carrying out these duties</strong>.
     </p>
     <p>
-      Further information and a link to the online form can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/medical-exemptions" target="_blank">
+      Further information and a link to download the form can be found here: 
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/medical-exemptions" target="_blank" rel="noopener noreferrer">
       Medical exemptions | Sheffield City Council</a>
     </p>
 
@@ -1767,9 +1768,11 @@ const medicalExemptionsTaxi = new ContentBusiness(
 
   <h3>How to Apply</h3>
     <ol>
-      <li>Complete the <strong>online form</strong> to request a medical exemption</li>
-      <li>Obtain <strong>medical evidence</strong> from your GP, or a doctor approved by the council – ensure this confirms that you cannot carry passengers with wheelchairs, and/or assistance dogs</li>
-      <li>Submit the evidence to support your application</li>
+      <li>Dowload a copy of the <strong>Driver Exemption Application Form</strong> from the council website</li>  
+      <li>The custoemr should complete the first section</li>
+      <li>The customer must get the second section completed by their GP, or a doctor approved by the council – 
+          this counts as the <strong> medical evidence</strong> that confirms that you cannot carry passengers with wheelchairs, and/or assistance dogs</li>
+      <li>Submit the completed application form by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
     </ol>
 
     <p>
@@ -1785,7 +1788,7 @@ const medicalExemptionsTaxi = new ContentBusiness(
     
     `,
 
-  { buttonLabel: "Apply Medical Exemption", formName: "request_driver_med_exemp" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "driver_exemption_information_provided" },
   {
@@ -1828,9 +1831,11 @@ const orderReplacementTaxiItems = new ContentBusiness(
       The service allows users to order replacements online for a small fee per item.
     </p>
     <p>
-      Full details, including a document showing pictures of the different items and a link to the form to order replacements 
-      can be found here:<a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/order-replacement-taxi-items"target="_blank">
+      Full details, including a document showing pictures of the different items can be found here:<a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/order-replacement-taxi-items" target="_blank" rel="noopener noreferrer">
       Order replacement taxi items | Sheffield City Council</a>
+    </p>
+    <p>
+      Customers need to click on the picture of the item they wish to order in the document and this will redirect them to a payment link to order the item.
     </p>
 
         <button
@@ -1885,7 +1890,7 @@ const orderReplacementTaxiItems = new ContentBusiness(
 
   `,
 
-  { buttonLabel: "Order Replacement Items", formName: "request_replacement_taxi" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "order_taxi_replacements_information_provided" },
   {
@@ -1952,7 +1957,7 @@ const renewHackneyCarriageVehicleLicence = new ContentBusiness(
   <h3>Useful Links</h3>
     <p>
       Detailed information about all stages of renewing a hackney carriage vehicle licence can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-hackney-carriage" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-hackney-carriage" target="_blank" rel="noopener noreferrer">
       Renewing a hackney carriage vehicle licence | Sheffield City Council</a>
     </p>
 
@@ -1971,7 +1976,7 @@ const renewHackneyCarriageVehicleLicence = new ContentBusiness(
 
     <p>
       The Hackney Carriage Vehicle Licence Policy, and a link to the online renewal form can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-hackney-carriage/renew-licence" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-hackney-carriage/renew-licence" target="_blank" rel="noopener noreferrer">
       Renew your hackney carriage vehicle licence | Sheffield City Council</a>
     </p>
 
@@ -2157,7 +2162,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
 
     <p>
       Full details about the process and requirements can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator" target="_blank" rel="noopener noreferrer">
       Renewing a private hire operator licence | Sheffield City Council</a> 
     </p>
     
@@ -2175,8 +2180,8 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     </button>
 
     <p>
-      Customers can renew a Private Hire Operator Licence through Sheffield City Council using an online form available here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank">
+      Customers can download a copy of the form to renew a Private Hire Operator Licence through the Council website here: 
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank" rel="noopener noreferrer">
       Renew a private hire operator licence | Sheffield City Council</a> 
     </p>
     
@@ -2201,14 +2206,14 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     <div class="accordion-content">
       <p>Customers need to:</p>
         <ol>
-          <li>Complete the <strong>renew private hire operator licence form</strong> online.</li>
-          <li>Submit any supporting documents.</li>
+          <li>Download a copy of the <strong>Renewal for a private hire operator licence form</strong> from the Council website</li>
+          <li>Complete the form and submit along with any supporting documents by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
           <li>Ensure all required information is provided, as the council will not process incomplete applications.</li>
         </ol>
     
       <p>
-        The application is completed online via the council’s website - this can be found here: 
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank">
+        The application can be dowloaded from council’s website, here: 
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank" rel="noopener noreferrer">
         Renew a private hire operator licence | Sheffield City Council</a>
       </p>
     
@@ -2301,7 +2306,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     
       <p> 
         A full breakdown of fees can be found here: 
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank">
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-operator/renewing-private-hire-operator/renew" target="_blank" rel="noopener noreferrer">
         Renew a private hire operator licence | Sheffield City Council</a> 
       </p>
       <p>
@@ -2362,7 +2367,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     </p>
     <p>
       This can be found here: 
-      <a href="https://www.sheffield.gov.uk/sites/default/files/2025-02/private_hire_operator_and_private_hire_vehicle_licence_policy_0_2.pdf" target="_blank">
+      <a href="https://www.sheffield.gov.uk/sites/default/files/2025-02/private_hire_operator_and_private_hire_vehicle_licence_policy_0_2.pdf" target="_blank" rel="noopener noreferrer">
       Private Hire Operator and Vehicle Licence Policy</a>
     </p>
     
@@ -2381,7 +2386,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     
     `,
 
-  { buttonLabel: "Renew Private Hire Operator Licence", formName: "renew_taxi_operator_lice" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "taxi_operator_renew_licence_information_provided" },
   {
@@ -2455,7 +2460,7 @@ const renewPrivateHireVehicleLicence = new ContentBusiness(
   <h3>Useful Links</h3>
     <p>
       Detailed information about all stages of renewing a private hire vehicle licence can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-private-hire" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-private-hire" target="_blank" rel="noopener noreferrer">
       Renewing a private hire vehicle licence | Sheffield City Council</a>
     </p>
 
@@ -2474,7 +2479,7 @@ const renewPrivateHireVehicleLicence = new ContentBusiness(
 
     <p>
       A link to the online renewal form can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-private-hire/renew-licence" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/renewing-private-hire/renew-licence" target="_blank" rel="noopener noreferrer">
       Renew a private hire vehicle licence | Sheffield City Council</a>
     </p>
 
@@ -2660,7 +2665,7 @@ const renewTaxiDriverLicence = new ContentBusiness(
 
   <p>
     Detailed information about all stages of renewing a taxi driver licence can be found here:
-    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/renewing-taxi-driver-licence" target="_blank">
+    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/renewing-taxi-driver-licence" target="_blank" rel="noopener noreferrer">
     Renewing a taxi driver licence | Sheffield City Council</a>
   </p>
 
@@ -2679,7 +2684,7 @@ const renewTaxiDriverLicence = new ContentBusiness(
 
   <p>
     A link to the licensing policy and the online form that needs to be completed can be found here:
-    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/renewing-taxi-driver-licence/renew-taxi" target="_blank">
+    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/renewing-taxi-driver-licence/renew-taxi" target="_blank" rel="noopener noreferrer">
     Renew a taxi driver licence | Sheffield City Council</a>
   </p>
 
@@ -2839,7 +2844,7 @@ const reportTaxiAccident = new ContentBusiness(
     
     <p>
       Further details and a link to the form can be found here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/road"target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/road"target="_blank" rel="noopener noreferrer">
       Road traffic accident or damage | Sheffield City Council</a>
     </p>
     
@@ -2992,7 +2997,7 @@ const surrenderLicence = new ContentBusiness(
   </p>
   <p>
     For <strong>private hire</strong> vehicles, customers need to click on <strong>Surrender your vehicle licence</strong> at this link:
-    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/surrender"target="_blank">
+    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/surrender"target="_blank" rel="noopener noreferrer">
     Surrender a private hire vehicle licence | Sheffield City Council</a></p>
   </p>
     <button
@@ -3010,7 +3015,7 @@ const surrenderLicence = new ContentBusiness(
 
   <p>
     For <strong>hackney carriage</strong> vehicles, customers need to click on <strong>Surrender your vehicle licence</strong> at this link:
-    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/Surrender-vehicle-licence"target="_blank">
+    <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/Surrender-vehicle-licence"target="_blank" rel="noopener noreferrer">
     Surrender a hackney carriage vehicle licence | Sheffield City Council</a></p>
   </p>
     <button
@@ -3084,7 +3089,7 @@ const taxiComplaints = new ContentBusiness(
     </p>    
     <p>
       Complaints are currently submitted by email using a form available here: 
-      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/passenger-information/complain-about-taxi-or-driver" target="_blank">
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/passenger-information/complain-about-taxi-or-driver" target="_blank" rel="noopener noreferrer">
       Complain about a taxi or driver | Sheffield City Council</a>
     </p>
 
@@ -3126,7 +3131,12 @@ const taxiComplaints = new ContentBusiness(
       Customers should complete a <strong>taxi incident/complaint form</strong>, providing as much detail as possible to support the investigation.
     </p>
     <p>
-      Submit the form and any supporting information (such as evidence) to the taxi licensing service via email at 
+      This form is available from the council website, here: 
+      <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/passenger-information/complain-about-taxi-or-driver" target="_blank" rel="noopener noreferrer">
+      Complain about a taxi or driver | Sheffield City Council</a>
+    </p>
+    <p>
+      Submit the form and any supporting information (such as evidence) to the taxi licensing service <strong>via email</strong> at 
       <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a>.
     </p>
 
@@ -3196,7 +3206,7 @@ const transferLicence = new ContentBusiness(
     <h3>How to Transfer a Vehicle Licence</h3>
       <p>
         The previous licence holder must complete the online form to request to transfer a vehicle licence. The form can be found here:
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/transfer"target="_blank">
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/transfer"target="_blank" rel="noopener noreferrer">
         Transfer a vehicle licence | Sheffield City Council</a>
       </p>
 
@@ -3285,7 +3295,7 @@ const taxiAdvertisingConsent = new ContentBusiness(
     <p>Full details and a link to apply online can be found here:</p>
       <ul>
         <li>For <strong>private hire</strong> vehicles: 
-            <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private-0" target="_blank">
+            <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private-0" target="_blank" rel="noopener noreferrer">
             Private hire advertising consent | Sheffield City Council</a></li>
       </ul>
 
@@ -3304,7 +3314,7 @@ const taxiAdvertisingConsent = new ContentBusiness(
 
       <ul>
         <li>For <strong>hackney carriage</strong> vehicles: 
-            <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/hackney-0" target="_blank">
+            <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/hackney-0" target="_blank" rel="noopener noreferrer">
             Hackney carriage advertising consent | Sheffield City Council</a></li>
       </ul>
 
@@ -3475,7 +3485,7 @@ const taxiVehicleInspections = new ContentBusiness(
     </p>
     <p>
       Further details about vehicle testing can be found here: 
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/vehicle" target="_blank">
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/vehicle" target="_blank" rel="noopener noreferrer">
         Vehicle inspections and testing | Sheffield City Council</a>
     </p>
   
@@ -3494,7 +3504,7 @@ const taxiVehicleInspections = new ContentBusiness(
 
     <p>
       A copy of the Vehicle Testing Customer Charter can be found here: 
-      <a href="https://www.sheffield.gov.uk/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private-hire-vehicle-licence/inspections-and-testing/vehicle-testing-customer-charter" target="_blank">
+      <a href="https://www.sheffield.gov.uk/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private-hire-vehicle-licence/inspections-and-testing/vehicle-testing-customer-charter" target="_blank" rel="noopener noreferrer">
       Vehicle testing customer charter | Sheffield City Council</a>
     </p>
 
