@@ -704,7 +704,7 @@ const applyPrivateHireOperatorLicence = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"],
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const applyPrivateHireVehicleLicence = new ContentBusiness(
@@ -1289,24 +1289,25 @@ const changeOfNameOrAddress = new ContentBusiness(
   `
   <h3>Overview</h3>
     <p>
-      Customers (taxi drivers) must inform the council <strong>using an online form</strong> if they change their name or address so that their licensing records can be updated.
+      Customers (taxi drivers) must inform the council if they change their name or address so that their licensing records can be updated.
     </p>
     <p>
       The customer must contact the council straight away after changing their name or address.
     </p>
     <p>
-      There is <strong>no charge</strong> unless licence documents need to be reissued.
+      There is <strong>no charge</strong> to update records. There is a charge of <strong>£15</strong> if licence documents need to be reissued.
     </p>
 
   <h3>How to Notify the Council</h3>
     <p>To update their name or address, the customer must:</p>
         <ul>
-            <li>Complete the <strong>online form</strong>.</li>
+            <li>Email the details of the change to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
             <li>Provide their <strong>DVLA driving licence</strong> showing the new name or address.</li>
+            <li>Complete the online form to request updated documents, and pay the £15 fee.</li> 
         </ul>
     
     <p>
-      The update form can be found here: 
+      Further information, and the forms to request updated documentation, can be found here: 
       <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/taxi-drivers/change-name-or-address" target="_blank" rel="noopener noreferrer">
       Change of name or address | Sheffield City Council</a>
     </p>
@@ -1383,7 +1384,7 @@ const changeOfNameOrAddress = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "11/06/2026", name: "Liz Taster" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 
@@ -1709,7 +1710,7 @@ const taxiDriverMedical = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const medicalExemptionsTaxi = new ContentBusiness(
@@ -1817,7 +1818,7 @@ const medicalExemptionsTaxi = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "19/06/2026", name: "Liz Taster" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const orderReplacementTaxiItems = new ContentBusiness(
@@ -1915,7 +1916,7 @@ const orderReplacementTaxiItems = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "18/06/2026", name: "Liz Taster" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const renewHackneyCarriageVehicleLicence = new ContentBusiness(
@@ -2418,7 +2419,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"],
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster"}
 );
 
 const renewPrivateHireVehicleLicence = new ContentBusiness(
@@ -2838,12 +2839,12 @@ const reportTaxiAccident = new ContentBusiness(
       licensed by Sheffield City Council.
     </p>
     <p>
-      Drivers must complete the <strong>Accident Damage Report form online</strong>, then await vehicle inspection and Licensing 
+      Drivers must complete the <strong>Vehicle Accident Report Form</strong>, then await vehicle inspection and Licensing 
       instructions before returning to work. This ensures compliance with taxi licensing requirements and maintains passenger safety.
     </p>
     
     <p>
-      Further details and a link to the form can be found here: 
+      Further details, and a a copy of the form to download, can be found here: 
       <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/road"target="_blank" rel="noopener noreferrer">
       Road traffic accident or damage | Sheffield City Council</a>
     </p>
@@ -2868,7 +2869,12 @@ const reportTaxiAccident = new ContentBusiness(
     </summary>
     <div class="accordion-content">
       <p>
-        Drivers (or vehicle proprietors) must complete an <strong>Accident Damage Report form online</strong>.
+        Drivers (or vehicle proprietors) must download and complete a <strong>Vehicle Accident Report Form</strong> from the Council website, here:
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/road"target="_blank" rel="noopener noreferrer">
+      Road traffic accident or damage | Sheffield City Council</a>.
+      </p>
+      <p>
+        Once completed the form should be submitted by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a>
       </p>
       <p>
         Details provided must be <strong>accurate and complete</strong>.
@@ -2943,7 +2949,7 @@ const reportTaxiAccident = new ContentBusiness(
     
     `,
 
-  { buttonLabel: "Report Accident", formName: "report_vehicle_accident" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "vehicle_accident_information_provided" },
   {
@@ -2978,7 +2984,7 @@ const reportTaxiAccident = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const surrenderLicence = new ContentBusiness(
@@ -3184,7 +3190,7 @@ const taxiComplaints = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 const transferLicence = new ContentBusiness(
@@ -3195,7 +3201,7 @@ const transferLicence = new ContentBusiness(
     <h3>Overview</h3>
       <p>
         If you transfer your vehicle licence to another person or company, <strong>you must contact us within 14 days</strong>.<br> 
-        It is an offence if you to fail to notify us that your vehicle licence has been transferred to another person or company.<br>
+        It is an offence if you fail to notify us that your vehicle licence has been transferred to another person or company.<br>
       </p>
       <p>
         Only the previous vehicle owner can request to transfer a vehicle licence.<br>
@@ -3205,8 +3211,9 @@ const transferLicence = new ContentBusiness(
 
     <h3>How to Transfer a Vehicle Licence</h3>
       <p>
-        The previous licence holder must complete the online form to request to transfer a vehicle licence. The form can be found here:
-        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/transfer"target="_blank" rel="noopener noreferrer">
+        The previous licence holder must complete the online form to request to transfer a vehicle licence. 
+        The form is within Big Change, and a link to log in can be found here:
+        <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/transfer" target="_blank" rel="noopener noreferrer">
         Transfer a vehicle licence | Sheffield City Council</a>
       </p>
 
@@ -3254,7 +3261,7 @@ const transferLicence = new ContentBusiness(
 
     `,
 
-    { buttonLabel: "Transfer Licence", formName: "request_vehicle_transfer"},
+    { buttonLabel: "", formName: ""},
     { typeKey: "" },
     { typeKey: "transfer_vehicle_license_information_provided"},
     {
@@ -3271,7 +3278,7 @@ const transferLicence = new ContentBusiness(
       ],
       categories: ["Business", "Taxi Licensing"],
     },
-    { date: "22/09/2026", name: "Andy Walker"} 
+    { date: "17/12/2026", name: "Liz Taster" } 
   );
 
 const taxiAdvertisingConsent = new ContentBusiness(
@@ -3292,7 +3299,7 @@ const taxiAdvertisingConsent = new ContentBusiness(
       This applies to both private hire vehicles and hackney carriage (taxi) vehicles.
     </p>
     
-    <p>Full details and a link to apply online can be found here:</p>
+    <p>Full details and a copy of the form to download and complete can be found here:</p>
       <ul>
         <li>For <strong>private hire</strong> vehicles: 
             <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/private-0" target="_blank" rel="noopener noreferrer">
@@ -3399,7 +3406,10 @@ const taxiAdvertisingConsent = new ContentBusiness(
     </summary>
     <div class="accordion-content">
       <p>
-        Applications are <strong>submitted online</strong>.
+        Customers need to download and complete the application form avaiable online (see links above).
+      </p>
+      <p>
+        Once completed the form should be submitted by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a>
       </p>
       <p>
         The application must be submitted by the <strong>vehicle owner</strong>.
@@ -3433,7 +3443,7 @@ const taxiAdvertisingConsent = new ContentBusiness(
 
   `,
 
-  { buttonLabel: "Request Advertising Consent", formName: "request_vehicle_advert" },
+  { buttonLabel: "", formName: "" },
   { typeKey: "" },
   { typeKey: "vehicle_advert_information_provided" },
   {
@@ -3465,7 +3475,7 @@ const taxiAdvertisingConsent = new ContentBusiness(
     ],
     categories: ["Business", "Taxi Licensing"]
   },
-  { date: "21/09/2026", name: "Andy Walker" }
+  { date: "17/12/2026", name: "Liz Taster" }
 );
 
 
