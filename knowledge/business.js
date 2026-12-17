@@ -1770,9 +1770,9 @@ const medicalExemptionsTaxi = new ContentBusiness(
   <h3>How to Apply</h3>
     <ol>
       <li>Dowload a copy of the <strong>Driver Exemption Application Form</strong> from the council website</li>  
-      <li>The custoemr should complete the first section</li>
+      <li>The customer should complete the first section</li>
       <li>The customer must get the second section completed by their GP, or a doctor approved by the council – 
-          this counts as the <strong> medical evidence</strong> that confirms that you cannot carry passengers with wheelchairs, and/or assistance dogs</li>
+          this provides the <strong> medical evidence</strong> that confirms that you cannot carry passengers with wheelchairs, and/or assistance dogs</li>
       <li>Submit the completed application form by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
     </ol>
 
@@ -1836,7 +1836,8 @@ const orderReplacementTaxiItems = new ContentBusiness(
       Order replacement taxi items | Sheffield City Council</a>
     </p>
     <p>
-      Customers need to click on the picture of the item they wish to order in the document and this will redirect them to a payment link to order the item.
+      Customers must use the document to order items.
+      <br>Once in the document, customers need to click on the picture of the item they wish to order and this will redirect them to a payment link to order the item.
     </p>
 
         <button
@@ -2208,7 +2209,7 @@ const renewPrivateHireOperatorLicence = new ContentBusiness(
       <p>Customers need to:</p>
         <ol>
           <li>Download a copy of the <strong>Renewal for a private hire operator licence form</strong> from the Council website</li>
-          <li>Complete the form and submit along with any supporting documents by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
+          <li>Complete the form and submit this, along with any supporting documents, by email to <a href="mailto:taxilicensing@sheffield.gov.uk">taxilicensing@sheffield.gov.uk</a></li>
           <li>Ensure all required information is provided, as the council will not process incomplete applications.</li>
         </ol>
     
@@ -2839,7 +2840,7 @@ const reportTaxiAccident = new ContentBusiness(
       licensed by Sheffield City Council.
     </p>
     <p>
-      Drivers must complete the <strong>Vehicle Accident Report Form</strong>, then await vehicle inspection and Licensing 
+      Drivers must complete and submit the <strong>Vehicle Accident Report Form</strong>, then await vehicle inspection and Licensing 
       instructions before returning to work. This ensures compliance with taxi licensing requirements and maintains passenger safety.
     </p>
     
@@ -2869,7 +2870,7 @@ const reportTaxiAccident = new ContentBusiness(
     </summary>
     <div class="accordion-content">
       <p>
-        Drivers (or vehicle proprietors) must download and complete a <strong>Vehicle Accident Report Form</strong> from the Council website, here:
+        Drivers (or vehicle proprietors) must download and complete a <strong>Vehicle Accident Report Form</strong> from the Council website, available here:
         <a href="https://www.sheffield.gov.uk/licences-permits-registrations/taxi-licensing/private-hire-and-hackney-carriage-vehicles/road"target="_blank" rel="noopener noreferrer">
       Road traffic accident or damage | Sheffield City Council</a>.
       </p>
