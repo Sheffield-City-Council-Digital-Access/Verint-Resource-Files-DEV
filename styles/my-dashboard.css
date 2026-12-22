@@ -204,12 +204,14 @@
   border-color: var(--c-purple-darken);
 }
 
-#dform_container .dashboard-details-container .card.council-tax {
+#dform_container .dashboard-details-container .card.council-tax,
+#dform_container .dashboard-details-container .card.grit-bins {
   background: var(--c-brand-accents-teal);
   border-color: var(--c-core-brand-primary);
 }
 
-#dform_container .dashboard-details-container .card.council-tax p {
+#dform_container .dashboard-details-container .card.council-tax p,
+#dform_container .dashboard-details-container .card.grit-bins p {
   text-align: center;
 }
 
@@ -226,18 +228,21 @@
   list-style: none;
 }
 
-#dform_container .dashboard-details-container .card.recycling ul li {
+#dform_container .dashboard-details-container .card.recycling ul li,
+#dform_container .dashboard-details-container .card.grit-bins ul li {
   display: flex;
   align-items: center;
   gap: var(--spacing-xs);
 }
 
-#dform_container .dashboard-details-container .card.recycling ul li:focus-within {
+#dform_container .dashboard-details-container .card.recycling ul li:focus-within,
+#dform_container .dashboard-details-container .card.grit-bins ul li:focus-within {
   background: var(--c-focus-links);
   box-shadow: inset 0 -2px 0 0 var(--c-greys-black);
 }
 
-#dform_container .dashboard-details-container .card.recycling ul li::before {
+#dform_container .dashboard-details-container .card.recycling ul li::before,
+#dform_container .dashboard-details-container .card.grit-bins ul li::before {
   content: '';
   position: unset;
   left: unset;
@@ -250,7 +255,8 @@
   background-repeat: no-repeat;
 }
 
-#dform_container .dashboard-details-container .card.recycling ul li:focus-within::before {
+#dform_container .dashboard-details-container .card.recycling ul li:focus-within::before,
+#dform_container .dashboard-details-container .card.grit-bins ul li:focus-within::before {
   background-image: url(../icons/arrow-right-black.svg);
 }
 
