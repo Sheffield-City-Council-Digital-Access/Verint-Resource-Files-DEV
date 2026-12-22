@@ -220,7 +220,8 @@
   border-color: var(--c-green-darken);
 }
 
-#dform_container .dashboard-details-container .card.recycling ul {
+#dform_container .dashboard-details-container .card.recycling ul,
+#dform_container .dashboard-details-container .card.grit-bins ul {
   display: flex;
   flex-direction: column;
   align-items: center;
